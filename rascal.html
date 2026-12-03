@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rascal – Pebblewulff</title>
+  <meta name="description" content="Rascal — a pixel-art dungeon card game for Android, coming soon. Screenshots and details.">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --fg: #1d1c1a;
+      --muted: #6b675f;
+      --accent: #85602b;
+      --gold: #b5854b;
+      --on-gold: #1d1c1a;
+      --line: #e3dfd6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161614;
+        --fg: #ece9e2;
+        --muted: #a29d93;
+        --accent: #d9aa66;
+        --gold: #c99a5c;
+        --on-gold: #161614;
+        --line: #2e2d29;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
+    a { color: var(--accent); }
+    .back { display: inline-block; margin-bottom: 24px; line-height: 0; }
+    .back img { width: 200px; height: auto; }
+    .intro { display: flex; gap: 24px; align-items: flex-start; }
+    .intro-icon { flex: none; width: 120px; height: auto; }
+    @media (max-width: 540px) {
+      .intro { flex-direction: column; gap: 16px; }
+    }
+    h1 { font-size: 1.9rem; margin: 0 0 6px; line-height: 1.2; }
+    .intro p { margin: 0 0 16px; }
+    /* Not a link yet: the game isn't on Google Play. When it is, make this
+       an <a class="btn" href="..."> like Boomcoin's. */
+    .soon {
+      display: inline-block;
+      border: 2px solid var(--gold);
+      color: var(--accent);
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    h2 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 48px 0 16px; }
+    .how { margin: 0; padding-left: 1.2em; }
+    .how li + li { margin-top: 6px; }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    @media (max-width: 540px) {
+      .shots { grid-template-columns: repeat(2, 1fr); }
+    }
+    .shots a { display: block; line-height: 0; }
+    .shots img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+    }
+    footer {
+      margin: 64px 0 0;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { margin-right: 16px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html"><img src="images/wordmark.webp" width="480" height="160" alt="Pebblewulff Games home"></a>
+
+  <div class="intro">
+    <img class="intro-icon" src="images/rascal-icon.webp" width="240" height="240" alt="Rascal app icon">
+    <div>
+      <h1>Rascal</h1>
+      <p>Delve a dungeon dealt from a single deck: fight monsters, equip shields and drink potions, four cards per room. Every room is a choice and one bad call ends your run, so how deep can you go?</p>
+      <span class="soon">Coming soon to Google Play</span>
+    </div>
+  </div>
+
+  <h2>How it plays</h2>
+  <ul class="how">
+    <li>Each room deals four cards. Deal with three of them; the fourth stays for the next room.</li>
+    <li>Monsters hurt you, shields soak up the damage and potions heal you, but a shield wears down with every blow.</li>
+    <li>Don't like a room? Run away, but never from two in a row.</li>
+    <li>Five dungeons, each with its own twist. Beat one to find its treasure and take it into the next.</li>
+    <li>Earn gold from every kill and spend it in the Store on items that help your next run.</li>
+  </ul>
+
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <a href="images/rascal/screenshot-1.webp"><img src="images/rascal/screenshot-1.webp" width="720" height="1280" alt="Four cards per room: a skeleton, two shields and a potion in the Crypt"></a>
+    <a href="images/rascal/screenshot-2.webp"><img src="images/rascal/screenshot-2.webp" width="720" height="1280" alt="Face the boss: the Black Knight hurls a fireball in the Ruined Armoury"></a>
+    <a href="images/rascal/screenshot-3.webp"><img src="images/rascal/screenshot-3.webp" width="720" height="1280" alt="Five dungeons, each with a twist: the Dungeons screen"></a>
+    <a href="images/rascal/screenshot-4.webp"><img src="images/rascal/screenshot-4.webp" width="720" height="1280" alt="Choose your treasures: preparing for the Dragon's Lair"></a>
+    <a href="images/rascal/screenshot-5.webp"><img src="images/rascal/screenshot-5.webp" width="720" height="1280" alt="Collect all five treasures: the Treasures screen"></a>
+    <a href="images/rascal/screenshot-6.webp"><img src="images/rascal/screenshot-6.webp" width="720" height="1280" alt="The Rascal main menu at the dungeon gate"></a>
+  </div>
+
+  <footer>
+    <a href="index.html">All games</a>
+    <a href="privacy.html">Privacy policy</a>
+    <span>&copy; 2026 Pebblewulff</span>
+  </footer>
+</div>
+</body>
+</html>
