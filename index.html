@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,12 +23,15 @@
       --bg: #f6f4ef;
       --fg: #1d1c1a;
       --muted: #6b675f;
-      --accent: #85602b;   /* links: deeper gold so text stays readable */
-      --gold: #b5854b;     /* button: the logo's outline gold */
+      --accent: #85602b;
+      /* links: deeper gold so text stays readable */
+      --gold: #b5854b;
+      /* button: the logo's outline gold */
       --on-gold: #1d1c1a;
       --card: #ffffff;
       --line: #e3dfd6;
     }
+
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #161614;
@@ -40,19 +44,53 @@
         --line: #2e2d29;
       }
     }
-    * { box-sizing: border-box; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       background: var(--bg);
       color: var(--fg);
       font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-    header { padding: 40px 0 8px; text-align: center; }
-    .logo { margin: 0; line-height: 0; }
-    .logo img { width: 320px; max-width: 80%; height: auto; }
-    .tag { color: var(--muted); margin: 12px 0 0; }
-    h2 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 48px 0 16px; }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      padding: 40px 0 8px;
+      text-align: center;
+    }
+
+    .logo {
+      margin: 0;
+      line-height: 0;
+    }
+
+    .logo img {
+      width: 320px;
+      max-width: 80%;
+      height: auto;
+    }
+
+    .tag {
+      color: var(--muted);
+      margin: 12px 0 0;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 48px 0 16px;
+    }
+
     .game {
       background: var(--card);
       border: 1px solid var(--line);
@@ -62,16 +100,49 @@
       gap: 24px;
       align-items: flex-start;
     }
-    .game + .game { margin-top: 16px; }
-    .game-icon { flex: none; width: 120px; height: auto; }
-    .game-icon-link { flex: none; line-height: 0; border-radius: 22%; transition: transform 0.15s; }
-    .game-icon-link:hover, .game-icon-link:focus-visible { transform: scale(1.05); }
-    .game-text { min-width: 0; }
-    @media (max-width: 540px) {
-      .game { flex-direction: column; gap: 16px; }
+
+    .game+.game {
+      margin-top: 16px;
     }
-    .game h3 { margin: 0 0 6px; font-size: 1.4rem; }
-    .game p { margin: 0 0 16px; }
+
+    .game-icon {
+      flex: none;
+      width: 120px;
+      height: auto;
+    }
+
+    .game-icon-link {
+      flex: none;
+      line-height: 0;
+      border-radius: 22%;
+      transition: transform 0.15s;
+    }
+
+    .game-icon-link:hover,
+    .game-icon-link:focus-visible {
+      transform: scale(1.05);
+    }
+
+    .game-text {
+      min-width: 0;
+    }
+
+    @media (max-width: 540px) {
+      .game {
+        flex-direction: column;
+        gap: 16px;
+      }
+    }
+
+    .game h3 {
+      margin: 0 0 6px;
+      font-size: 1.4rem;
+    }
+
+    .game p {
+      margin: 0 0 16px;
+    }
+
     .btn {
       display: inline-block;
       background: var(--gold);
@@ -81,7 +152,11 @@
       border-radius: 8px;
       font-weight: 600;
     }
-    a { color: var(--accent); }
+
+    a {
+      color: var(--accent);
+    }
+
     footer {
       margin: 64px 0 40px;
       padding-top: 20px;
@@ -89,9 +164,13 @@
       color: var(--muted);
       font-size: 0.9rem;
     }
-    footer a { margin-right: 16px; }
+
+    footer a {
+      margin-right: 16px;
+    }
   </style>
 </head>
+
 <body>
   <div class="wrap">
     <header>
@@ -101,24 +180,30 @@
 
     <h2>Games</h2>
     <div class="game">
-      <a class="game-icon-link" href="boomcoin.html"><img class="game-icon" src="images/boomcoin-icon.webp" width="240" height="240" alt="Boomcoin screenshots"></a>
+      <a class="game-icon-link" href="boomcoin.html"><img class="game-icon" src="images/boomcoin-icon.webp" width="240"
+          height="240" alt="Boomcoin screenshots"></a>
       <div class="game-text">
         <h3>Boomcoin: Royal Coin Pusher</h3>
-        <p>Boomcoin is a neon arcade coin dozer for Android: drop coins onto a moving shelf, push them over the edge to win, and set off bombs to blast the pile loose. It's quick, colourful and free to play, with optional ads that give you bonus coins and gems.</p>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.pebblewulff.boomcoin">Get it on Google Play</a>
-      </div>
-    </div>
-
-    <div class="game">
-      <a class="game-icon-link" href="rascal.html"><img class="game-icon" src="images/rascal-icon.webp" width="240" height="240" alt="Rascal screenshots"></a>
-      <div class="game-text">
-        <h3>Rascal</h3>
-        <p>Delve a dungeon dealt from a single deck: fight monsters, equip shields and drink potions, four cards per room. Every room is a choice and one bad call ends your run, so how deep can you go?</p>
-        <a class="btn" href="rascal.html">Coming soon to Google Play</a>
+        <p>Boomcoin is a neon arcade coin dozer for Android: drop coins onto a moving shelf, push them over the edge to
+          win, and set off bombs to blast the pile loose. It's quick, colourful and free to play, with optional ads that
+          give you bonus coins and gems.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.pebblewulff.boomcoin">Get it on Google
+          Play</a>
       </div>
     </div>
 
     <!--
+    <div class="game">
+      <a class="game-icon-link" href="rascal.html"><img class="game-icon" src="images/rascal-icon.webp" width="240"
+          height="240" alt="Rascal screenshots"></a>
+      <div class="game-text">
+        <h3>Rascal</h3>
+        <p>Delve a dungeon dealt from a single deck: fight monsters, equip shields and drink potions, four cards per
+          room. Every room is a choice and one bad call ends your run, so how deep can you go?</p>
+        <a class="btn" href="rascal.html">Coming soon to Google Play</a>
+      </div>
+    </div>
+
     <div class="game">
       <img class="game-icon" src="images/gridrunner-icon.webp" width="240" height="240" alt="Gridrunner app icon">
       <div class="game-text">
@@ -146,4 +231,5 @@
     </footer>
   </div>
 </body>
+
 </html>
